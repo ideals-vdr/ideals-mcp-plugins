@@ -2,7 +2,7 @@
   "name": "ideals",
   "displayName": "Ideals",
   "description": "Work with your Ideals virtual data rooms: find and read documents, manage rooms, folders, users and permissions, and handle Q&A for due diligence.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Ideals",

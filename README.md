@@ -10,3 +10,9 @@ Each folder is self-contained and has its own README with setup steps.
 
 - Help center: https://helpcenter.idealsvdr.com
 - Privacy policy: https://www.idealsvdr.com/privacy/
+
+## License
+
+Copyright 2026 Ideals. Licensed under the [Apache License 2.0](LICENSE).
+
+The Ideals name and logos are trademarks of Ideals and are not licensed under the Apache License 2.0.
