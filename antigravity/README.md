@@ -5,11 +5,11 @@ Connect Google Antigravity to [Ideals Virtual Data Room](https://www.idealsvdr.c
 ## What you can do
 
 - **Data rooms:** list your rooms and see their details, create a room, or schedule a room to close.
-- **Documents:** browse folders, search by name or content, read file text, and download, upload, rename, move, copy and delete files.
+- **Documents:** browse folders, search by name or content, read file text, and download, rename, move, copy and delete files.
 - **Users and groups:** list participants and groups, invite users, and update roles.
 - **Permissions:** see who can access a folder or document, and get permission reports.
 - **Q&A:** list and search questions, ask, answer, and assign experts.
-- **Activity:** see who viewed or downloaded what, with summaries and exports.
+- **Activity:** see who viewed or downloaded what, and export the activity log.
 
 Every call runs as the signed-in user. The agent sees and changes only what that user's Ideals role and permissions allow.
 
