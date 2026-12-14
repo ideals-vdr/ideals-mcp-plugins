@@ -5,6 +5,7 @@ Plugins and connector packages that connect AI tools to [Ideals Virtual Data Roo
 | Folder | Tool |
 |---|---|
 | [`antigravity/`](antigravity/) | Google Antigravity plugin |
+| [`perplexity/`](perplexity/) | Perplexity plugin |
 
 Each folder is self-contained and has its own README with setup steps.
 

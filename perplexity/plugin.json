@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ideals",
+  "version": "1.0.0",
+  "description": "Work with your Ideals virtual data rooms: find and read documents, manage rooms, folders, users and permissions, and handle Q&A for due diligence.",
+  "author": {
+    "name": "Ideals",
+    "url": "https://www.idealsvdr.com"
+  },
+  "homepage": "https://github.com/ideals-vdr/ideals-mcp-plugins/tree/main/perplexity",
+  "repository": "https://github.com/ideals-vdr/ideals-mcp-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["data room", "vdr", "due diligence", "m&a", "documents", "legal", "q&a"]
+}
